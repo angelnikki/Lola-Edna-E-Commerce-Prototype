@@ -28,7 +28,7 @@ Lola Edna’s Homemade Food is a prototype e-commerce web application for a loca
 
 Yep, Full Stack Dev days lol
 
-**Instructor:** Kamil Jade Corpuz
+**Instructor:** Kamil Jade Corpuz  
 **Course:** CSP 115 - Human Computer Interaction  
 **Original Submission Date:** April 14, 2026  
 **Repository Upload Date:** October 3, 2026  
